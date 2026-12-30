@@ -168,10 +168,15 @@ examples/        CoverType / t-SNE example
 docs/            figures
 ```
 
-## Reference
+## References
 
 J. A. Lee and M. Verleysen, "Quality assessment of dimensionality reduction:
 Rank-based criteria", *Neurocomputing* 72(7–9):1431–1443, 2009.
+
+J. A. Lee, Diego H. Peluffo-Ordóñez, and M. Verleysen,  
+"Multi-scale similarities in stochastic neighbour embedding: 
+Reducing dimensionality while preserving both local and global structure",
+*Neurocomputing* 169(5):246-261, 2015.
 
 ## License
 
